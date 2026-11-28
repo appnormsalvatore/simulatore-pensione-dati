@@ -2,28 +2,166 @@
   "VersioneNormativa": "2026.1 - Leggi Vigenti",
   "Profili": [
     {
-      "Nome": "Carabinieri / Forze di Polizia e Armate",
+      "Nome": "Carabinieri",
       "AliquotaContributiva": 0.33,
       "HaMaggiorazioneUnQuinto": true,
       "MaxAnniMaggiorazione": 5,
-      "ConsenteRiformaInabilita": true,
-      "MoltiplicatoreInabilita": 1.05
+      "TestoInabilita": "Congedo per inabilità / riforma medica (dispensa dal servizio)",
+      "MoltiplicatoreInabilita": 1.05,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per l'Arma dei Carabinieri in base al D.Lgs. 30/04/1997 n. 165, al D.Lgs. 15/03/2010 n. 66 (Codice Ordinamento Militare) e alla Legge 22/12/2011 n. 214 (Riforma Fornero e succ. mod. 2026), applicando le maggiorazioni di servizio (1/5 fino a 5 anni) e le regole di riforma medica. Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Carabiniere / Carabiniere Scelto",
+        "Appuntato / Appuntato Scelto",
+        "Appuntato Scelto Qualifica Speciale (q.s.)",
+        "Vice Brigadiere / Brigadiere",
+        "Brigadiere Capo / Brigadiere Capo q.s.",
+        "Maresciallo / Maresciallo Ordinario / Capo",
+        "Maresciallo Maggiore / Luogotenente / Lgt. c.s.",
+        "Ufficiale (Sottotenente - Generale)"
+      ]
     },
     {
-      "Nome": "Dipendente Pubblico (Enti Locali / Ministeri)",
+      "Nome": "Polizia di Stato",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": true,
+      "MaxAnniMaggiorazione": 5,
+      "TestoInabilita": "Dispensa dal servizio per inabilità fisica / riforma",
+      "MoltiplicatoreInabilita": 1.05,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per la Polizia di Stato in base al D.Lgs. 30/04/1997 n. 165, al D.P.R. 24/04/1982 n. 335 e alla Legge 22/12/2011 n. 214 (e succ. mod. 2026), includendo le maggiorazioni di servizio (1/5) e i coefficienti del Comparto Sicurezza. Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Agente / Agente Scelto",
+        "Assistente / Assistente Capo",
+        "Assistente Capo Coordinatore",
+        "Vice Sovrintendente / Sovrintendente",
+        "Sovrintendente Capo / Sovrintendente Capo Coord.",
+        "Vice Ispettore / Ispettore / Ispettore Capo",
+        "Ispettore Superiore / Sostituto Commissario",
+        "Funzionario / Dirigente"
+      ]
+    },
+    {
+      "Nome": "Guardia di Finanza",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": true,
+      "MaxAnniMaggiorazione": 5,
+      "TestoInabilita": "Congedo per inabilità / riforma medica (dispensa dal servizio)",
+      "MoltiplicatoreInabilita": 1.05,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per la Guardia di Finanza in base al D.Lgs. 30/04/1997 n. 165, alla Legge 23/04/1959 n. 189 e alla Legge 22/12/2011 n. 214 (e succ. mod. 2026), con calcolo degli scivoli contributivi (1/5) e moltiplicatore di inabilità. Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Finanziere / Finanziere Scelto",
+        "Appuntato / Appuntato Scelto",
+        "Appuntato Scelto Qualifica Speciale (q.s.)",
+        "Vice Brigadiere / Brigadiere",
+        "Brigadiere Capo / Brigadiere Capo q.s.",
+        "Maresciallo / Maresciallo Ordinario / Capo",
+        "Maresciallo Aiutante / Luogotenente / Lgt. c.s.",
+        "Ufficiale (Sottotenente - Generale)"
+      ]
+    },
+    {
+      "Nome": "Polizia Penitenziaria",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": true,
+      "MaxAnniMaggiorazione": 5,
+      "TestoInabilita": "Dispensa dal servizio per inabilità fisica / riforma",
+      "MoltiplicatoreInabilita": 1.05,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per la Polizia Penitenziaria in base al D.Lgs. 30/04/1997 n. 165, al D.Lgs. 30/10/1992 n. 443 e alla Legge 22/12/2011 n. 214 (e succ. mod. 2026), applicando le maggiorazioni di servizio (1/5). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Agente / Agente Scelto",
+        "Assistente / Assistente Capo",
+        "Assistente Capo Coordinatore",
+        "Vice Sovrintendente / Sovrintendente",
+        "Sovrintendente Capo / Sovrintendente Capo Coord.",
+        "Vice Ispettore / Ispettore / Ispettore Capo",
+        "Ispettore Superiore / Sostituto Commissario",
+        "Funzionario / Dirigente"
+      ]
+    },
+    {
+      "Nome": "Forze Armate (Esercito / Marina / Aeronautica)",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": true,
+      "MaxAnniMaggiorazione": 5,
+      "TestoInabilita": "Congedo per inabilità / riforma medica",
+      "MoltiplicatoreInabilita": 1.05,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per le Forze Armate in base al D.Lgs. 30/04/1997 n. 165, al D.Lgs. 15/03/2010 n. 66 (COM) e alla Legge 22/12/2011 n. 214 (e succ. mod. 2026). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Graduato / Caporal Maggiore / Sottocapo / Aviere Capo",
+        "Graduato Capo / Aiutante",
+        "Sergente / Sergente Maggiore / Capo",
+        "Maresciallo / Capo / Primo Maresciallo / Luogotenente",
+        "Ufficiale"
+      ]
+    },
+    {
+      "Nome": "Dipendente Pubblico (Ministeri / Enti Locali / Scuola)",
       "AliquotaContributiva": 0.33,
       "HaMaggiorazioneUnQuinto": false,
       "MaxAnniMaggiorazione": 0,
-      "ConsenteRiformaInabilita": true,
-      "MoltiplicatoreInabilita": 1.00
+      "TestoInabilita": "Dispensa per inabilità assoluta e permanente (Art. 2 c. 12 L. 335/1995)",
+      "MoltiplicatoreInabilita": 1.00,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per il Pubblico Impiego (Gestione Dipendenti Pubblici ex INPDAP) in base alla Legge 08/08/1995 n. 335 (Riforma Dini) e alla Legge 22/12/2011 n. 214 (Riforma Fornero e succ. mod. 2026). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Area Operatori / Assistenti (Ex Cat. A/B/C)",
+        "Area Funzionari / Elevata Qualificazione (Ex Cat. D)",
+        "Docente / Personale ATA",
+        "Dirigente Pubblico"
+      ]
+    },
+    {
+      "Nome": "Medici e Dirigenti Sanitari (SSN)",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": false,
+      "MaxAnniMaggiorazione": 0,
+      "TestoInabilita": "Inabilità assoluta e permanente a qualsiasi proficuo lavoro",
+      "MoltiplicatoreInabilita": 1.00,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per i Dirigenti Medici e Sanitari SSN in base alla Legge 08/08/1995 n. 335, al D.Lgs. 30/12/1992 n. 502 e alla Legge 22/12/2011 n. 214 (e succ. mod. 2026). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Dirigente Medico / Veterinario",
+        "Dirigente Sanitario non Medico",
+        "Medico di Medicina Generale / Pediatra"
+      ]
     },
     {
       "Nome": "Dipendente Privato (INPS FPLD)",
       "AliquotaContributiva": 0.33,
       "HaMaggiorazioneUnQuinto": false,
       "MaxAnniMaggiorazione": 0,
-      "ConsenteRiformaInabilita": false,
-      "MoltiplicatoreInabilita": 1.00
+      "TestoInabilita": "Pensione di inabilità ordinaria (Legge 12/06/1984 n. 222)",
+      "MoltiplicatoreInabilita": 1.00,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per i Lavoratori Dipendenti del Settore Privato (INPS FPLD) in base alla Legge 08/08/1995 n. 335 e alla Legge 22/12/2011 n. 214 (Riforma Fornero e succ. mod. 2026), con aliquota contributiva al 33%. Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Operaio / Apprendista",
+        "Impiegato",
+        "Quadro",
+        "Dirigente Aziendale"
+      ]
+    },
+    {
+      "Nome": "Artigiani e Commercianti (INPS)",
+      "AliquotaContributiva": 0.24,
+      "HaMaggiorazioneUnQuinto": false,
+      "MaxAnniMaggiorazione": 0,
+      "TestoInabilita": "",
+      "MoltiplicatoreInabilita": 1.00,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per Artigiani e Commercianti (Gestioni Speciali Autonomi INPS) in base alla Legge 02/08/1990 n. 233, alla Legge 335/1995 e alla Legge 214/2011 (e succ. mod. 2026), con aliquota IVS al 24%. Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Titolare d'Impresa / Socio",
+        "Coadiuvante Familiare"
+      ]
+    },
+    {
+      "Nome": "Liberi Professionisti (Gestione Separata / Casse)",
+      "AliquotaContributiva": 0.2607,
+      "HaMaggiorazioneUnQuinto": false,
+      "MaxAnniMaggiorazione": 0,
+      "TestoInabilita": "",
+      "MoltiplicatoreInabilita": 1.00,
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per i Liberi Professionisti in base all'Art. 2 comma 26 della Legge 08/08/1995 n. 335 (Gestione Separata INPS) e al D.Lgs. 10/02/1996 n. 103 (Casse Previdenziali Private) e Legge 214/2011 (e succ. mod. 2026). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "GradiQualifiche": [
+        "Professionista senza Cassa (Gestione Separata INPS)",
+        "Professionista iscritto ad Albo / Cassa Previdenziale"
+      ]
     }
   ],
   "CoefficientiTrasformazione": {
