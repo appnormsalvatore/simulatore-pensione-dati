@@ -109,17 +109,20 @@
       ]
     },
     {
-      "Nome": "Medici e Dirigenti Sanitari (SSN)",
+      "Nome": "Personale Sanitario SSN (Medici, Infermieri, Tecnici, OSS)",
       "AliquotaContributiva": 0.33,
       "HaMaggiorazioneUnQuinto": false,
       "MaxAnniMaggiorazione": 0,
-      "TestoInabilita": "Inabilità assoluta e permanente a qualsiasi proficuo lavoro",
+      "TestoInabilita": "Inabilità assoluta e permanente a qualsiasi proficuo lavoro (Art. 2 c. 12 L. 335/1995)",
       "MoltiplicatoreInabilita": 1.00,
-      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per i Dirigenti Medici e Sanitari SSN in base alla Legge 08/08/1995 n. 335, al D.Lgs. 30/12/1992 n. 502 e alla Legge 22/12/2011 n. 214 (e succ. mod. 2026). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
+      "RiferimentoNormativo": "Il sistema eseguirà la simulazione per il Personale del Servizio Sanitario Nazionale (Dirigenza Medica e Comparto Sanità) in base alla Legge 08/08/1995 n. 335, al D.Lgs. 30/12/1992 n. 502 e alla Legge 22/12/2011 n. 214 (Riforma Fornero e succ. mod. 2026). Per verificare aggiornamenti premi \"AGGIORNA ALLA LEGGE ATTUALE\".",
       "GradiQualifiche": [
         "Dirigente Medico / Veterinario",
-        "Dirigente Sanitario non Medico",
-        "Medico di Medicina Generale / Pediatra"
+        "Dirigente Sanitario non Medico (Biologo, Farmacista, Psicologo)",
+        "Medico di Medicina Generale / Pediatra di Libera Scelta",
+        "Infermiere / Ostetrica / Professioni Sanitarie Infermieristiche",
+        "Tecnico Sanitario (Radiologia, Laboratorio, Riabilitazione)",
+        "Operatore Socio Sanitario (OSS) / Ausiliario Specializzato"
       ]
     },
     {
