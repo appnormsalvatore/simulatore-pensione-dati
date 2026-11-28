@@ -1,0 +1,42 @@
+{
+  "VersioneNormativa": "2026.1 - Leggi Vigenti",
+  "Profili": [
+    {
+      "Nome": "Carabinieri / Forze di Polizia e Armate",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": true,
+      "MaxAnniMaggiorazione": 5,
+      "ConsenteRiformaInabilita": true,
+      "MoltiplicatoreInabilita": 1.05
+    },
+    {
+      "Nome": "Dipendente Pubblico (Enti Locali / Ministeri)",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": false,
+      "MaxAnniMaggiorazione": 0,
+      "ConsenteRiformaInabilita": true,
+      "MoltiplicatoreInabilita": 1.00
+    },
+    {
+      "Nome": "Dipendente Privato (INPS FPLD)",
+      "AliquotaContributiva": 0.33,
+      "HaMaggiorazioneUnQuinto": false,
+      "MaxAnniMaggiorazione": 0,
+      "ConsenteRiformaInabilita": false,
+      "MoltiplicatoreInabilita": 1.00
+    }
+  ],
+  "CoefficientiTrasformazione": {
+    "57": 0.04204,
+    "58": 0.04308,
+    "59": 0.04419,
+    "60": 0.04536,
+    "61": 0.04661,
+    "62": 0.04795,
+    "63": 0.04936,
+    "64": 0.05088,
+    "65": 0.05250,
+    "66": 0.05423,
+    "67": 0.05608
+  }
+}
